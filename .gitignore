@@ -1,0 +1,15 @@
+# Directories
+Pick_pasta_2/
+data/
+output/
+__pycache__/
+vaetest/
+
+# Files
+*.pth
+*.npz
+*.mcap
+*.png
+
+# systems
+.DS_Store
